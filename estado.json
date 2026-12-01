@@ -1161,9 +1161,15 @@
     "14864",
     "14863",
     "14862",
-    "14865"
+    "14865",
+    "14872",
+    "14868",
+    "14871",
+    "14866",
+    "14869",
+    "14867"
   ],
-  "ultima_execucao": "2026-11-30T08:46:36.385Z",
+  "ultima_execucao": "2026-12-01T08:46:31.028Z",
   "observacao": "Catch-up controlado: backlog anterior a 2026-05-05 marcado como visto para evitar disparo histórico; próximo run alerta apenas novidades desde 2026-05-05.",
   "ultimos_por_tipo_ano": {
     "Medida Provisória|2026": 35,
@@ -1171,7 +1177,7 @@
     "Proposta de Emenda Constitucional da Casa|2026": 4,
     "Projeto de Lei Complementar da Casa|2026": 1,
     "Projeto de Lei Complementar do Executivo|2026": 5,
-    "Projeto de Lei da Casa|2026": 280,
+    "Projeto de Lei da Casa|2026": 284,
     "Projeto de Lei da Defensoria Pública|2026": 1,
     "Projeto de Lei de Conversão|2026": 5,
     "Projeto de Lei do Executivo|2026": 21,
