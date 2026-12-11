@@ -1213,9 +1213,24 @@
     "14911",
     "14910",
     "14909",
-    "14908"
+    "14908",
+    "14935",
+    "14934",
+    "14933",
+    "14932",
+    "14931",
+    "14930",
+    "14929",
+    "14928",
+    "14927",
+    "14926",
+    "14923",
+    "14922",
+    "14921",
+    "14920",
+    "14919"
   ],
-  "ultima_execucao": "2026-12-10T08:46:41.262Z",
+  "ultima_execucao": "2026-12-11T08:46:18.644Z",
   "observacao": "Catch-up controlado: backlog anterior a 2026-05-05 marcado como visto para evitar disparo histórico; próximo run alerta apenas novidades desde 2026-05-05.",
   "ultimos_por_tipo_ano": {
     "Medida Provisória|2026": 35,
@@ -1234,6 +1249,7 @@
     "Requerimento|2026": 810,
     "Projeto de Lei Complementar da Defensoria Pública|2026": 5,
     "Proposta de Emenda Constitucional do Executivo|2026": 1,
-    "Projeto de Lei Complementar do TJ|2026": 1
+    "Projeto de Lei Complementar do TJ|2026": 1,
+    "Projeto de Decreto Legislativo|2026": 15
   }
 }
